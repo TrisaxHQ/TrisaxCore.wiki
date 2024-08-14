@@ -49,13 +49,3 @@ Trisax Coin will continue to evolve with a focus on enhancing privacy, transacti
 ## Conclusion
 
 Trisax Coin is positioned to redefine digital finance by offering a secure, fast, and integrated cryptocurrency solution. As we advance, we are committed to developing features that meet the needs of the global community while maintaining our core values of privacy, speed, and integration.
-
-## Contact and Community
-
-Join our community and stay updated with the latest developments:
-
-- **Website:** [trisaxcoin.org](https://trisaxcoin.org)
-- **Twitter:** [@TrisaxCoin](https://twitter.com/TrisaxCoin)
-- **Discord:** [Join Trisax Community](https://discord.com/invite/trisax)
-
-We invite you to be part of the Trisax journey as we revolutionize the digital currency landscape.
